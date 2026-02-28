@@ -1,0 +1,15 @@
+﻿{
+  "name": "twitter-keyword-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Search X/Twitter for specific keywords in a timeframe",
+  "main": "twitter_keyword_bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node twitter_keyword_bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "playwright": "^1.52.0"
+  }
+}

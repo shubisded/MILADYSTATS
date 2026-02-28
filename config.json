@@ -1,0 +1,16 @@
+{
+  "keywords": "Kim Jong Un is A mAster Of Goooooon",
+  "duration-hours": 24,
+  "lang": "",
+  "max-tweets": 20000,
+  "enable-leaderboard": true,
+  "leaderboard-size": 1,
+  "post-on-run": true,
+  "headless": true,
+  "user-data-dir": ".playwright-profile",
+  "browser-channel": "msedge",
+  "cookies-file": "x-cookies.json",
+  "scroll-delay-ms": 1200,
+  "max-no-new-rounds": 12,
+  "max-scrolls": 2000
+}

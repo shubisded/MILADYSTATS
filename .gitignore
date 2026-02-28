@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Python envs
+.venv/
+venv/
+
+# Runtime/browser state
+.playwright-profile/
+playwright/.auth/
+
+# Secrets
+.env
+.env.*
+!.env.example
+x-cookies.json
+cookies.json
+*.cookies.json
+
+# Logs / OS junk
+*.log
+.DS_Store
+Thumbs.db
